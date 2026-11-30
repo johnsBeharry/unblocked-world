@@ -11,8 +11,8 @@
   ],
   "introduction": [
     "UNBLOCKED invites artists, designers and",
-    "independent creatives to submit poster work",
-    "that explores Ownership. We welcome new",
+    "independent creatives to submit posters",
+    "exploring Ownership. We welcome new",
     "concepts developed for this open call as well",
     "as relevant work made previously. There are",
     "no prescribed visual directions. We are",
@@ -93,7 +93,7 @@
   "judging": {
     "id": "review-process",
     "title": "Review Process",
-    "description": "Submissions are reviewed by the UNBLOCKED team for eligibility and their engagement with the Ownership theme. Further information about selection and programme outcomes will be shared with participants.",
+    "description": "Submissions are reviewed for eligibility and engagement with the Ownership theme by the judges and UNBLOCKED board. Winning entries selected through this process become part of the UNBLOCKED Archive. Submission does not guarantee selection or inclusion in the archive.",
     "statusLabel": "Status",
     "rounds": [
       {
@@ -104,12 +104,12 @@
       {
         "title": "Under Review",
         "status": "Under Review",
-        "description": "Your work is being considered by the UNBLOCKED team."
+        "description": "Your work is being considered by the judges and UNBLOCKED board."
       },
       {
         "title": "Selected",
         "status": "Selected",
-        "description": "Your work has been selected for programme presentation."
+        "description": "Your work has been selected as a winning entry for the UNBLOCKED Archive."
       }
     ],
     "progressTitle": "Progress Overview",
@@ -132,10 +132,10 @@
     ],
     "prize": {
       "question": "What do I get if I win?",
-      "answer": "Winning entries receive recognition across our channels and programme materials, with selected works becoming part of the broader exhibition experience.",
+      "answer": "Winning entries are selected by the judges and UNBLOCKED board. Selected work becomes part of the UNBLOCKED Archive and may be featured in exhibitions, publications and other programme activities.",
       "prizes": [
         "1st Place (£500)",
-        "2st Place (£300)",
+        "2nd Place (£300)",
         "3rd Place (£100)"
       ]
     }

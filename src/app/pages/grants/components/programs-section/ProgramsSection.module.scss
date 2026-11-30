@@ -4,14 +4,15 @@
 .section {
   width: 100vw;
   color: #101010;
-  height: vw(1667);
+  min-height: vw(1667);
+  height: auto;
   padding: vw(40) 0;
   background-color: #d9d9d9;
 
-  // The last card ends the section: no bottom padding (it showed a grey strip
-  // above the next section).
+  // Let the content determine the section height so the next section cannot
+  // overlap the program cards when copy grows.
   @include mobile {
-    height: auto;
+    min-height: 0;
     padding-bottom: 0;
   }
 
@@ -67,30 +68,21 @@
 
     &__item {
       display: flex;
-      height: vw(800);
+      min-height: vw(800);
+      height: auto;
       padding: vw(20);
       flex-direction: column;
       justify-content: space-between;
 
       @include mobile {
-        height: vw(1336);
+        min-height: vw(1336);
+        height: auto;
         padding: vw(42) vw(40) vw(63);
       }
 
       &:first-child {
         color: #d9d9d9;
         background-color: #2449ed;
-        // Keep the longer description and its link clear of the fixed section
-        // marker at the bottom of the viewport.
-        padding-bottom: vw(140);
-
-        .blocks__item-detail {
-          max-width: none;
-        }
-
-        @include mobile {
-          padding-bottom: vw(63);
-        }
       }
 
       &:last-child {

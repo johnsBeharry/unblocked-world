@@ -4,21 +4,20 @@
     "href": "#submission-process"
   },
   "introText": [
-    "This page explains how to prepare",
-    "and submit work for the poster",
-    "contest. The first theme is",
-    "Ownership."
+    "How to prepare and submit",
+    "new or previously made poster",
+    "work for the Ownership",
+    "open call."
   ],
   "introduction": [
-    "UNBLOCKED seeks provocative poster work",
-    "that challenges the everyday – from visual",
-    "politics to personal manifesto, from editorial",
-    "critique to insurgent imagery. Everyone is",
-    "invited. For this first edition, special focus is",
-    "on poster responses that interrogate",
-    "Ownership, asking what it means to take, give,",
-    "claim, resist, and remake authorship and",
-    "shared space."
+    "UNBLOCKED invites artists, designers and",
+    "independent creatives to submit poster work",
+    "that explores Ownership. We welcome new",
+    "concepts developed for this open call as well",
+    "as relevant work made previously. There are",
+    "no prescribed visual directions. We are",
+    "interested in the ideas, questions and",
+    "perspectives behind each submission."
   ],
   "navigation": {
     "title": "Sections",
@@ -29,16 +28,10 @@
       "id": "submission-process",
       "title": "Submission Process",
       "items": [
-        {
-          "text": "Visit the poster contest page.",
-          "href": "/posters"
-        },
-        "Read the contest overview.",
-        {
-          "text": "Review the Ownership theme.",
-          "href": "/posters#ownership-theme"
-        },
-        "Create one or more original poster responses.",
+        "Visit the Ownership open call page.",
+        "Read the open call overview.",
+        "Review the Ownership theme.",
+        "Choose a poster you've already made or create a new response.",
         "Prepare your poster file or files and any supporting assets.",
         "Open the submit page.",
         "Complete the participant information.",
@@ -91,62 +84,36 @@
       "id": "rules",
       "title": "Rules",
       "items": [
-        "Submitted work must be original.",
-        "You must have the right to submit the work.",
-        "Submitted work must be original.",
-        "You must have the right to submit the work.",
+        "Submitted work must be your own, or you must have permission and the right to submit it.",
+        "Work created before this open call is welcome.",
         "Publication or exhibition versions may be requested later."
       ]
     }
   ],
   "judging": {
-    "id": "judging-process",
-    "title": "Judging Process",
-    "description": "The competition review process takes place across four rounds. During each round, submitted posters are reviewed and either progress to the next stage or conclude their journey. Each round represents a different level of selection and feedback.",
+    "id": "review-process",
+    "title": "Review Process",
+    "description": "Submissions are reviewed by the UNBLOCKED team for eligibility and their engagement with the Ownership theme. Further information about selection and programme outcomes will be shared with participants.",
     "statusLabel": "Status",
     "rounds": [
       {
-        "title": "Round 1 (Accepted)",
-        "status": "Accepted",
-        "description": "Your work has been viewed by the team, considered eligible, and successfully accepted into the poster contest.",
-        "items": [
-          "Submitted work must be original.",
-          "You must have the right to submit the work."
-        ]
+        "title": "Received",
+        "status": "Received",
+        "description": "Your submission has been received."
       },
       {
-        "title": "Round 2 (Potential Selection)",
+        "title": "Under Review",
         "status": "Under Review",
-        "description": "Your work has been highlighted as a potential selection.",
-        "items": [
-          "The jury has actively discussed the work.",
-          "The jury has reviewed its strengths.",
-          "The jury has considered it for future selection."
-        ]
+        "description": "Your work is being considered by the UNBLOCKED team."
       },
       {
-        "title": "Round 3 (Exceptional Merit)",
-        "status": "Shortlisted",
-        "description": "Your work has been highlighted as a potential selection.",
-        "items": [
-          "The jury has actively discussed the work.",
-          "The jury has reviewed its strengths.",
-          "The jury has considered it for future selection."
-        ]
-      },
-      {
-        "title": "Round 4 (Selected)",
+        "title": "Selected",
         "status": "Selected",
-        "description": "Your work has been highlighted as a potential selection.",
-        "items": [
-          "The jury has actively discussed the work.",
-          "The jury has reviewed its strengths.",
-          "The jury has considered it for future selection."
-        ]
+        "description": "Your work has been selected for programme presentation."
       }
     ],
     "progressTitle": "Progress Overview",
-    "progress": "Accepted (→) Under Review (→) Shortlisted (→) Selected"
+    "progress": "Received (→) Under Review (→) Selected"
   },
   "afterSubmission": {
     "id": "after-submission",

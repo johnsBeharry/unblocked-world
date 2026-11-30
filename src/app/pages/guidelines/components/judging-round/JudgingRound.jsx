@@ -3,7 +3,7 @@ import styles from './JudgingRound.module.scss'
 import { RuledList } from '../guideline-section/GuidelineSection.jsx'
 import { RevealText } from '../../../../../components/RevealText/RevealText.jsx'
 
-export function JudgingRound({ title, status, statusLabel, description, items }) {
+export function JudgingRound({ title, status, statusLabel, description, items = [] }) {
   return (
     <article className={styles.round}>
       <div className={styles.roundHeader}>

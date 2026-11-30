@@ -93,7 +93,7 @@
   "judging": {
     "id": "review-process",
     "title": "Review Process",
-    "description": "Submissions are reviewed for eligibility and engagement with the Ownership theme by the judges and UNBLOCKED board. Winning entries selected through this process become part of the UNBLOCKED Archive. Submission does not guarantee selection or inclusion in the archive.",
+    "description": "Submissions are reviewed for eligibility and engagement with the Ownership theme by the judges and UNBLOCKED board. Judging will take approximately two weeks after the open call closes. The selected winning posters will be added to the digital UNBLOCKED Archive, and winners will be interviewed. Submission does not guarantee selection.",
     "statusLabel": "Status",
     "rounds": [
       {
@@ -132,11 +132,11 @@
     ],
     "prize": {
       "question": "What do I get if I win?",
-      "answer": "Winning entries are selected by the judges and UNBLOCKED board. Selected work becomes part of the UNBLOCKED Archive and may be featured in exhibitions, publications and other programme activities.",
+      "answer": "The Ownership open call has a $2,000 prize pool. The winner receives $1,000, with $500 each for second place and the runner-up. Winners will be interviewed, and their selected posters will become part of the UNBLOCKED digital Archive.",
       "prizes": [
-        "1st Place (£500)",
-        "2nd Place (£300)",
-        "3rd Place (£100)"
+        "Winner ($1,000)",
+        "Second Place ($500)",
+        "Runner-up ($500)"
       ]
     }
   }

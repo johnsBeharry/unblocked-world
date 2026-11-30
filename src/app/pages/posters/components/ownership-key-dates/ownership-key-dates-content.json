@@ -4,7 +4,7 @@
     "Sec.06",
     "(Key Dates)"
   ],
-  "intro": "The Ownership open call is open for submissions from 1 December 2026 to 31 January 2027.",
+  "intro": "The Ownership open call closes on 31 January 2027. Judging takes place over the following two weeks, with winner announcements and interviews to follow. Selected winning posters will be added to the digital UNBLOCKED Archive.",
   "dates": [
     {
       "number": "01",
@@ -15,6 +15,26 @@
       "number": "02",
       "milestone": "Submission Deadline",
       "date": "31.01.2027"
+    },
+    {
+      "number": "03",
+      "milestone": "Judging Period",
+      "date": "01.02—14.02.2027"
+    },
+    {
+      "number": "04",
+      "milestone": "Winner Announcement",
+      "date": "February 2027"
+    },
+    {
+      "number": "05",
+      "milestone": "Winner Interviews",
+      "date": "Following announcement"
+    },
+    {
+      "number": "06",
+      "milestone": "Digital Archive",
+      "date": "After selection"
     }
   ]
 }

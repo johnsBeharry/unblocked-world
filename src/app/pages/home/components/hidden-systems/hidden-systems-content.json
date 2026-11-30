@@ -1,23 +1,38 @@
 {
   "headline": {
-    "top": ["Making", "Different"],
-    "bottom": ["Perspectives", "Visible"]
+    "top": [
+      "Making",
+      "Hidden"
+    ],
+    "bottom": [
+      "Systems",
+      "Visible"
+    ]
   },
-  "sideLabels": ["(Through art)", "(Through exhibitions)"],
+  "sideLabels": [
+    "(Through creative work)",
+    "(Through exhibitions)"
+  ],
   "copy": [
-    "Through creative work. Through open questions.",
-    "Through people who bring their own perspectives to the systems we share."
+    "Creative work makes systems easier to see, question and understand.",
+    "We're building the UNBLOCKED Archive, a growing collection of selected creative work exploring the systems shaping our lives. Through open calls and exhibitions, it brings different perspectives together and gives them a place to be seen, shared and revisited."
   ],
   "mobileCopy": [
-    "Through creative work.",
-    "Through open questions.",
-    "Through people who see things",
-    "differently and imagine what",
-    "else might be possible."
+    "We're building the",
+    "UNBLOCKED Archive, a growing",
+    "collection of selected creative",
+    "work exploring the systems",
+    "shaping our lives."
   ],
   "brand": "UNBLOCKED",
   "partners": {
-    "pxpush": { "label": "pxpush", "href": "https://pxpush.com/?ref=unblocked" },
-    "spiral": { "label": "Spiral", "href": "https://spiral.xyz/?ref=unblocked" }
+    "pxpush": {
+      "label": "pxpush",
+      "href": "https://pxpush.com/?ref=unblocked"
+    },
+    "spiral": {
+      "label": "Spiral",
+      "href": "https://spiral.xyz/?ref=unblocked"
+    }
   }
 }

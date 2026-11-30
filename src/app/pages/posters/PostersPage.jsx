@@ -6,7 +6,6 @@ import { OwnershipComingNext } from "./components/ownership-coming-next/Ownershi
 import { OwnershipContestHero } from "./components/ownership-contest-hero/OwnershipContestHero.jsx";
 import { OwnershipExploration } from "./components/ownership-exploration/OwnershipExploration.jsx";
 import { OwnershipHowItWorks } from "./components/ownership-how-it-works/OwnershipHowItWorks.jsx";
-import { OwnershipJury } from "./components/ownership-jury/OwnershipJury.jsx";
 import { OwnershipKeyDates } from "./components/ownership-key-dates/OwnershipKeyDates.jsx";
 import { OwnershipProgramme } from "./components/ownership-programme/OwnershipProgramme.jsx";
 import { OwnershipReferences } from "./components/ownership-references/OwnershipReferences.jsx";
@@ -22,7 +21,6 @@ export function PostersPage() {
           <OwnershipExploration />
           <OwnershipReferences />
           <OwnershipProgramme />
-          <OwnershipJury />
           <OwnershipHowItWorks />
           <OwnershipKeyDates />
           <OwnershipComingNext />

@@ -1,40 +1,40 @@
 {
   "label": "Key Dates",
   "title": [
-    "Sec.07",
+    "Sec.06",
     "(Key Dates)"
   ],
-  "intro": "The programme unfolds across a series of milestones guiding participants from theme announcement and submission through selection, exhibition, and publication",
+  "intro": "The Ownership open call closes on 31 January 2027. Judging takes place over the following two weeks, with winner announcements and interviews to follow. Selected winning posters will be added to the digital UNBLOCKED Archive.",
   "dates": [
     {
       "number": "01",
-      "milestone": "Theme Announced",
-      "date": "12.06.2026"
+      "milestone": "Open Call Opens",
+      "date": "01.12.2026"
     },
     {
       "number": "02",
       "milestone": "Submission Deadline",
-      "date": "12.09.2026"
+      "date": "31.01.2027"
     },
     {
       "number": "03",
-      "milestone": "Next Theme Announced",
-      "date": "12.12.2026"
+      "milestone": "Judging Period",
+      "date": "01.02—14.02.2027"
     },
     {
       "number": "04",
-      "milestone": "Selected Works Announced",
-      "date": "12.10.2026"
+      "milestone": "Winner Announcement",
+      "date": "February 2027"
     },
     {
       "number": "05",
-      "milestone": "Global Exhibition",
-      "date": "12.06.2027"
+      "milestone": "Winner Interviews",
+      "date": "Following announcement"
     },
     {
       "number": "06",
-      "milestone": "Final Publication",
-      "date": "12.06.2027"
+      "milestone": "Digital Archive",
+      "date": "After selection"
     }
   ]
 }

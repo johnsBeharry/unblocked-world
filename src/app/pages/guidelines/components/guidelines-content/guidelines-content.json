@@ -97,19 +97,32 @@
     "statusLabel": "Status",
     "rounds": [
       {
-        "title": "Received",
+        "title": "Submission Received",
         "status": "Received",
-        "description": "Your submission has been received."
+        "description": "Your submission has been received and checked for eligibility.",
+        "items": [
+          "Your entry is recorded.",
+          "Your submission meets the open call requirements."
+        ]
       },
       {
-        "title": "Under Review",
+        "title": "Judging",
         "status": "Under Review",
-        "description": "Your work is being considered by the judges and UNBLOCKED board."
+        "description": "The judges and UNBLOCKED board review eligible submissions over approximately two weeks after the open call closes.",
+        "items": [
+          "Submissions are considered for their response to the Ownership theme.",
+          "The judges and board select the winning entries."
+        ]
       },
       {
-        "title": "Selected",
+        "title": "Winners Selected",
         "status": "Selected",
-        "description": "Your work has been selected as a winning entry for the UNBLOCKED Archive."
+        "description": "The winning posters are added to the digital UNBLOCKED Archive. Winners are contacted about their interviews and prize awards.",
+        "items": [
+          "Winner: $1,000.",
+          "Second place: $500.",
+          "Runner-up: $500."
+        ]
       }
     ],
     "progressTitle": "Progress Overview",

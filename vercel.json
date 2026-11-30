@@ -5,9 +5,6 @@
     { "source": "/api/forms/:path*", "destination": "/api/forms?__path=:path*" },
     { "source": "/posters", "destination": "/posters/index.html" },
     { "source": "/guidelines", "destination": "/guidelines/index.html" },
-    { "source": "/grants", "destination": "/grants/index.html" },
-    { "source": "/grants/culture-grants", "destination": "/grants/culture-grants/index.html" },
-    { "source": "/grants/open-systems", "destination": "/grants/open-systems/index.html" },
     { "source": "/submit", "destination": "/submit/index.html" },
     { "source": "/submit/form/consent", "destination": "/submit/form/consent/index.html" }
   ]

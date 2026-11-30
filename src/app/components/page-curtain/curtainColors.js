@@ -4,9 +4,6 @@ const CURTAIN_COLORS = {
   '/': '#2850fe',
   '/posters': '#000000',
   '/guidelines': '#101010',
-  '/grants': '#101010',
-  '/grants/culture-grants': '#2449ed',
-  '/grants/open-systems': '#f546a4',
   '/submit': '#dc91a8',
 }
 // Any other path renders the 404 page.

@@ -9,11 +9,6 @@
         "href": "/posters"
       },
       {
-        "id": "grants",
-        "label": "Grants",
-        "href": "/grants"
-      },
-      {
         "id": "guidelines",
         "label": "Guidelines",
         "href": "/guidelines"

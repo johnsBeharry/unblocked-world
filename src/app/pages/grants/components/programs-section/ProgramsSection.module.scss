@@ -87,6 +87,12 @@
       &:first-child {
         color: #d9d9d9;
         background-color: #2449ed;
+
+        // The Culture Grants description has grown; let it use the full card
+        // width so it doesn't collide with the fixed-height card boundary.
+        .blocks__item-detail {
+          max-width: none;
+        }
       }
 
       &:last-child {

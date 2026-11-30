@@ -1,6 +1,12 @@
 {
-  "submitLink": { "label": "Submit Work (→)", "href": "/submit" },
-  "exploreLink": { "label": "(↓) Explore Themes", "href": "#ownership" },
+  "submitLink": {
+    "label": "Submit Your Poster (→)",
+    "href": "/submit"
+  },
+  "exploreLink": {
+    "label": "(↓) Explore Themes",
+    "href": "#ownership"
+  },
   "intro": {
     "title": "Making Hidden Systems Visible",
     "text": "The systems around us shape how we live. What we own. What lasts. What powers our lives. How we connect and organise. These are shared questions, open to different perspectives."

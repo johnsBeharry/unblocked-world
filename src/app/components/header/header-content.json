@@ -3,6 +3,7 @@
   "home": { "label": "Home", "href": "/" },
   "links": [
     { "label": "Poster", "href": "/posters" },
+    { "label": "Grants", "href": "/grants" },
     { "label": "Guidelines", "href": "/guidelines" },
     { "label": "Submit (→)", "href": "/submit" }
   ],

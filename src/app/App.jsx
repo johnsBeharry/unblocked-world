@@ -6,6 +6,9 @@ import { PostersPage } from "./pages/posters/PostersPage.jsx";
 import { GuidelinesPage } from "./pages/guidelines/GuidelinesPage.jsx";
 import { SubmitPage } from "./pages/submit/SubmitPage.jsx";
 import { ClientStaticPreviewPage } from "./pages/client-static-preview/ClientStaticPreviewPage.jsx";
+import { GrantsPage } from "./pages/grants/GrantsPage.jsx";
+import { CultureGrantsPage } from "./pages/culture-grants/CultureGrantsPage.jsx";
+import { OpenSystemsPage } from "./pages/open-systems/OpenSystemsPage.jsx";
 import { SmoothScroll } from "./components/smooth-scroll/SmoothScroll.jsx";
 import { PageCurtain } from "./components/page-curtain/PageCurtain.jsx";
 import { NotFoundPage } from "./pages/not-found/NotFoundPage.jsx";
@@ -15,13 +18,14 @@ const toPath = (url) => url.split("?")[0].replace(/\/$/, "") || "/";
 // Client routes; any other path renders the 404 page. A new route also needs
 // an entry in seo/seo-content.json, a vercel.json rewrite to its generated
 // <route>/index.html and a curtain colour (curtainColors.js, index.html).
-// The grants pages (pages/grants, culture-grants, open-systems) are disabled:
-// their code is kept, but they have no route and no nav or footer link.
 const PAGES = {
   "/": () => <HomePage />,
   "/posters": () => <PostersPage />,
   "/guidelines": () => <GuidelinesPage />,
   "/client-static": () => <ClientStaticPreviewPage />,
+  "/grants": () => <GrantsPage />,
+  "/grants/culture-grants": () => <CultureGrantsPage />,
+  "/grants/open-systems": () => <OpenSystemsPage />,
   "/submit": () => <SubmitPage />,
   "/submit/form/consent": () => <SubmitPage initialStep={4} />,
 };

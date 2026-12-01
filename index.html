@@ -18,5 +18,7 @@
     <style>#boot-cover{position:fixed;inset:0;z-index:1001;background:var(--curtain-color,#2850fe);animation:boot-cover-fallback 0s 6s forwards}@keyframes boot-cover-fallback{to{visibility:hidden}}@media (prefers-reduced-motion:reduce){#boot-cover{display:none}}</style>
     <div id="boot-cover" aria-hidden="true"></div>
     <noscript><style>#boot-cover{display:none}</style></noscript>
-    <div id="root"><!--ssr-outlet--></div><script type="module" src="/src/entry-client.jsx"></script></body>
+    <div id="root"><!--ssr-outlet--></div><script type="module" src="/src/entry-client.jsx"></script>
+    <!-- Umami analytics. Must stay after the app script: deferred and module scripts run in document order, so above it a slow cloud.umami.is would hold back the app. -->
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="e089506c-ae24-4244-b6f0-7c394c1f3c64"></script></body>
 </html>

@@ -4,11 +4,10 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat"],
-  // Wrangler runs this before bundling (deploy, dev, preview uploads), so a
-  // clean checkout needs no earlier build step: `npm run build` makes the
-  // static files in dist/client, and build:server the dist/server bundle the
-  // Worker imports its route list from.
-  "build": { "command": "npm run build && npm run build:server" },
+  // The Worker imports its route list from dist/server, which `npm run build`
+  // does not create. Wrangler runs this before bundling (deploy, dev, preview
+  // uploads); the static files in dist/client still come from `npm run build`.
+  "build": { "command": "npm run build:server" },
   "assets": {
     "directory": "dist/client",
     "binding": "ASSETS",

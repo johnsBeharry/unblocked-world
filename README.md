@@ -107,9 +107,9 @@ npm run start   # serves dist/client and both API routes on port 5173
   `/api/forms/*` proxy (same code as the Node server and Vercel). Workers take
   request bodies up to 25 MB here, so 20 MB motion posters upload (on Vercel
   they stop at 4.5 MB).
-- Run `npm run build` first for the static files in `dist/client`. Wrangler
-  then builds `dist/server` itself (`build.command` in `wrangler.jsonc`); the
-  Worker takes its route list from there to answer unknown paths with 404.
+- Wrangler builds the site itself before bundling (`build.command` in
+  `wrangler.jsonc`): the static files in `dist/client` and `dist/server`, where
+  the Worker takes its route list from to answer unknown paths with 404.
 - Like the Node server and Vercel, the Worker does not server-render: the
   browser renders the pages. The app is not safe to render on the server
   (`window` is read during render, e.g. in `PageCurtain`).

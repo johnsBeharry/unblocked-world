@@ -107,14 +107,12 @@ npm run start   # serves dist/client and both API routes on port 5173
   `/api/forms/*` proxy (same code as the Node server and Vercel). Workers take
   request bodies up to 25 MB here, so 20 MB motion posters upload (on Vercel
   they stop at 4.5 MB).
-- The Worker imports `dist/server/entry-server.js`, which `npm run build` does
-  not create: the deploy needs `npm run build:client && npm run build:server`
-  first, otherwise the bundle fails with `Could not resolve
-  "../dist/server/entry-server.js"`.
-- The Worker server-renders pages, but the app is not safe to render on the
-  server yet (`window` is read during render, e.g. in `PageCurtain`), so every
-  page answers 500 there until that is fixed. The Node server and Vercel do
-  not server-render.
+- Run `npm run build` first for the static files in `dist/client`. Wrangler
+  then builds `dist/server` itself (`build.command` in `wrangler.jsonc`); the
+  Worker takes its route list from there to answer unknown paths with 404.
+- Like the Node server and Vercel, the Worker does not server-render: the
+  browser renders the pages. The app is not safe to render on the server
+  (`window` is read during render, e.g. in `PageCurtain`).
 - Non-secret values are in `wrangler.jsonc` → `vars` (update
   `UNBLOCKED_EXTERNAL_CONTEST_SLUG` there); set the key with
   `npx wrangler secret put UNBLOCKED_EXTERNAL_API_KEY`.

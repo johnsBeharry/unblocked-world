@@ -39,17 +39,8 @@
     {
       "id": "who-can-submit",
       "title": "Who Can Submit",
-      "description": "The open call is open worldwide. You must be at least 18 years old to enter. You don't need to be a professional or have formal qualifications.",
-      "items": [
-        "Designers",
-        "Artists",
-        "Illustrators",
-        "Typographers",
-        "Students",
-        "Studios",
-        "Independent creatives",
-        "Collaborative groups"
-      ]
+      "description": "If you make things, explore ideas or use creativity to question the world around you, this is for you. We welcome artists, designers, creative technologists, makers and independent creatives working across disciplines. Whether you work with images, words, sound, moving image, physical materials, code or something that doesn't fit neatly into a category, we'd like to see your perspective. The open call is open worldwide to anyone aged 18 or over. You don't need formal qualifications or professional experience.",
+      "items": []
     },
     {
       "id": "before-submitting",
@@ -59,7 +50,7 @@
         "Your country and city.",
         "Your website or Instagram, if available.",
         "A title for your poster.",
-        "A short description of your concept, if you'd like to include one.",
+        "A short description of your concept, if you'd like to include one. If you use generative AI, include the tool name and prompts in this field.",
         "Your final poster file and any supporting assets."
       ]
     },
@@ -87,7 +78,9 @@
         "You can still use it. The licence doesn't stop you from sharing, publishing, exhibiting or licensing your work elsewhere.",
         "We'll credit you. We'll credit creators by name wherever reasonably possible. We may make small technical adjustments for sizing, printing or display, but won't fundamentally change your work.",
         "Make sure it's yours to submit. Your work must be your own, or you must have permission to submit it. Make sure you have the rights needed for any fonts, photographs, illustrations, textures or other third-party material you use, including for potential publication or exhibition.",
-        "By submitting, you confirm that you have the right to share the work with us and that doing so doesn't knowingly infringe someone else's rights."
+        "By submitting, you confirm that you have the right to share the work with us and that doing so doesn't knowingly infringe someone else's rights.",
+        "AI can be part of your process, but it can't be the author. Generative AI may be used only as a minor assistive element. The primary visual concept, composition and typography must reflect substantial human authorship. Fully AI-generated images without significant human creative transformation are not eligible.",
+        "Be transparent. If you use generative AI, disclose it in your Poster Concept field, including the tool name and prompts used."
       ]
     }
   ],
@@ -143,7 +136,7 @@
       },
       {
         "question": "Who can submit to the open call?",
-        "answer": "The open call is open worldwide to artists, designers, illustrators, typographers, students, studios, independent creatives and collaborative groups. You must be at least 18 years old to enter."
+        "answer": "Anyone aged 18 or over, anywhere in the world. We welcome artists, designers, creative technologists, makers and independent creatives working across disciplines. You don't need formal qualifications or professional experience."
       },
       {
         "question": "Do I need professional experience to submit?",
@@ -168,6 +161,10 @@
       {
         "question": "Do I keep the copyright to my poster?",
         "answer": "Yes. You retain copyright and moral authorship. If your poster is selected, you give UNBLOCKED permission to use it in connection with the programme. This includes the Archive and, if they go ahead, the book and exhibition currently in development. The licence is non-exclusive, so you can continue to use and share your work."
+      },
+      {
+        "question": "Can I use AI in my poster?",
+        "answer": "Yes, but AI can only play a minor supporting role. The primary visual concept, composition and typography must reflect substantial human authorship. Fully AI-generated images without significant human creative transformation are not eligible. If you use generative AI, tell us in your Poster Concept field, including the tool name and prompts used."
       }
     ],
     "prize": {

@@ -3,7 +3,7 @@ import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import styles from './GuidelinesContent.module.scss'
 import content from './guidelines-content.json'
-import { GuidelineSection, RuledList } from '../guideline-section/GuidelineSection.jsx'
+import { GuidelineSection } from '../guideline-section/GuidelineSection.jsx'
 import { JudgingRound } from '../judging-round/JudgingRound.jsx'
 import { FaqAccordion } from '../faq-accordion/FaqAccordion.jsx'
 import { RevealText } from '../../../../../components/RevealText/RevealText.jsx'
@@ -72,7 +72,13 @@ export function GuidelinesContent() {
           <section id={afterSubmission.id} className={styles.guideSection} aria-labelledby="after-title"><RevealText as="h2" id="after-title" className={styles.headline}>{afterSubmission.title}</RevealText><RevealText as="p">{afterSubmission.description}</RevealText></section>
         </div>
       </div>
-      <section className={styles.faqSection} aria-labelledby="faq-title"><h2 id="faq-title"><Label>{faq.title}</Label></h2><div className={styles.faqContent}>{faq.questions.map(question => <FaqAccordion key={question} question={question} />)}<FaqAccordion question={faq.prize.question} defaultOpen><RevealText as="p">{faq.prize.answer}</RevealText><ul className={styles.prizesList}>{faq.prize.prizes.map(prize => <RevealRow key={prize} className={styles.prizeItem} contentClassName={styles.prizeContent} lineClassName={styles.prizeRule}><span aria-hidden="true">•</span><span>{prize}</span></RevealRow>)}</ul></FaqAccordion></div></section>
+      <section className={styles.faqSection} aria-labelledby="faq-title">
+        <h2 id="faq-title"><Label>{faq.title}</Label></h2>
+        <div className={styles.faqContent}>
+          {faq.items.map(item => <FaqAccordion key={item.question} question={item.question}><RevealText as="p">{item.answer}</RevealText></FaqAccordion>)}
+          <FaqAccordion question={faq.prize.question}><RevealText as="p">{faq.prize.answer}</RevealText><ul className={styles.prizesList}>{faq.prize.prizes.map(prize => <RevealRow key={prize} className={styles.prizeItem} contentClassName={styles.prizeContent} lineClassName={styles.prizeRule}><span aria-hidden="true">•</span><span>{prize}</span></RevealRow>)}</ul></FaqAccordion>
+        </div>
+      </section>
     </section>
   )
 }

@@ -152,7 +152,7 @@
 @include mobile {
   .about {
     width: 100vw;
-    height: calc(100vw * 748 / 375);
+    height: calc(100vw * 790 / 375);
     overflow: clip;
 
     .desktopCopy { display: none; }
@@ -186,7 +186,7 @@
     }
 
     .descriptionLeft { top: calc(100vw * 327 / 375); }
-    .descriptionRight { top: calc(100vw * 448 / 375); }
+    .descriptionRight { top: calc(100vw * 572 / 375); }
 
     .rule {
       top: calc(100vw * 308 / 375);

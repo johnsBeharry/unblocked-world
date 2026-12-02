@@ -23,7 +23,7 @@ export function SmoothScroll() {
     gsap.ticker.add(tick)
     gsap.ticker.lagSmoothing(0)
 
-    // Links like /posters#ownership-theme: the app renders on the client, so
+    // Links like /open-call#ownership-theme: the app renders on the client, so
     // the browser's own fragment scroll runs before the section exists or
     // settles (fonts, RevealText splits, pin spacing). Scroll to the target
     // once fonts are ready and layout has had two frames, with fresh

@@ -88,6 +88,11 @@ app.use('/api/submissions', (error, req, res, next) => {
   res.status(status).json({ error: error.message || 'submission_request_failed' })
 })
 
+// The poster brief moved from /posters (and /poster) to /open-call.
+app.get(['/posters', '/poster'], (req, res) => {
+  res.redirect(301, '/open-call' + req.url.slice(req.path.length))
+})
+
 app.use(async (req, res, next) => {
   try {
     const url = req.originalUrl

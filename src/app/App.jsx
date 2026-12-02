@@ -19,7 +19,7 @@ const toPath = (url) => url.split("?")[0].replace(/\/$/, "") || "/";
 // their code is kept, but they have no route and no nav or footer link.
 const PAGES = {
   "/": () => <HomePage />,
-  "/posters": () => <PostersPage />,
+  "/open-call": () => <PostersPage />,
   "/guidelines": () => <GuidelinesPage />,
   "/client-static": () => <ClientStaticPreviewPage />,
   "/submit": () => <SubmitPage />,
@@ -50,7 +50,7 @@ export function App({ url = "/" }) {
 
   const page = PAGES[path]?.() ?? <NotFoundPage />;
   const headerColor =
-    path === "/posters"
+    path === "/open-call"
       ? HEADER_COLORS.poster
       : path === "/guidelines"
         ? HEADER_COLORS.guidelines

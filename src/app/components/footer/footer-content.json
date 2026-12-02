@@ -6,7 +6,7 @@
       {
         "id": "ownership",
         "label": "Ownership",
-        "href": "/posters"
+        "href": "/open-call"
       },
       {
         "id": "guidelines",
@@ -56,7 +56,7 @@
       "topLabel": "Current Theme (Ownership)",
       "bottomLink": {
         "label": "View Brief (→)",
-        "href": "/posters"
+        "href": "/open-call"
       }
     },
     "poster": {

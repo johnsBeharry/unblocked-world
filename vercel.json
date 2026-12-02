@@ -1,9 +1,13 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist/client",
+  "redirects": [
+    { "source": "/posters", "destination": "/open-call", "permanent": true },
+    { "source": "/poster", "destination": "/open-call", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/api/forms/:path*", "destination": "/api/forms?__path=:path*" },
-    { "source": "/posters", "destination": "/posters/index.html" },
+    { "source": "/open-call", "destination": "/open-call/index.html" },
     { "source": "/guidelines", "destination": "/guidelines/index.html" },
     { "source": "/submit", "destination": "/submit/index.html" },
     { "source": "/submit/form/consent", "destination": "/submit/form/consent/index.html" }

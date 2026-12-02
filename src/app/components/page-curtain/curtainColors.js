@@ -2,7 +2,7 @@
 // Keep in sync with the inline boot-cover script in index.html.
 const CURTAIN_COLORS = {
   '/': '#2850fe',
-  '/posters': '#000000',
+  '/open-call': '#000000',
   '/guidelines': '#101010',
   '/submit': '#dc91a8',
 }

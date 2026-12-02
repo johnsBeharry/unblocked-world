@@ -115,6 +115,12 @@ export default {
       return new Response('Method Not Allowed', { status: 405 })
     }
 
+    // The poster brief moved from /posters (and /poster) to /open-call.
+    const legacy = url.pathname.replace(/\/$/, '')
+    if (legacy === '/posters' || legacy === '/poster') {
+      return Response.redirect(new URL('/open-call' + url.search, url.origin).href, 301)
+    }
+
     const html = injectSeo(await getTemplate(request, env), url.pathname, url.origin)
       .replace('<!--ssr-outlet-->', '')
     // Unknown paths render the 404 page; send the matching status.

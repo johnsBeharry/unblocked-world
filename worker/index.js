@@ -1,8 +1,8 @@
 // Cloudflare Worker entry. Mirrors server/index.js (which stays for local dev):
 // static files are served by the ASSETS binding before this runs, so this
-// handles the form API proxy, the submissions API and server-renders every
-// other page.
-import { isKnownPath, render } from '../dist/server/entry-server.js'
+// handles the form API proxy, the submissions API and answers every other
+// page with the HTML shell, which the browser renders (like server/index.js).
+import { isKnownPath } from '../dist/server/entry-server.js'
 import { injectSeo } from '../src/app/seo/seoHead.js'
 import { ExternalSubmissionApiError, submitSubmission } from '../server/lib/externalSubmissionApi.js'
 import { proxyFormApi } from '../server/lib/formApiProxy.js'
@@ -122,7 +122,7 @@ export default {
     }
 
     const html = injectSeo(await getTemplate(request, env), url.pathname, url.origin)
-      .replace('<!--ssr-outlet-->', render(url.pathname + url.search))
+      .replace('<!--ssr-outlet-->', '')
     // Unknown paths render the 404 page; send the matching status.
     return new Response(html, {
       status: isKnownPath(url.pathname) ? 200 : 404,

@@ -29,5 +29,5 @@
   "dropping": "Drop to add",
   "fileCount": "{count} files: {names}",
   "yearPanelTitle": "Year Designed",
-  "conceptPlaceholder": "Describe your poster. If you used generative AI, include the tool name and prompts."
+  "conceptPlaceholder": "Describe your poster. If you used generative AI, disclose it here with the tool name and prompts."
 }

@@ -122,7 +122,10 @@
 @include mobile {
   .section {
     width: 100vw;
-    height: calc(100vw * 632 / 375);
+    height: auto;
+    // The two descriptions stack in flow below the rule, so extra wrapped
+    // lines (iOS Safari) push the next one down instead of printing over it.
+    padding: calc(100vw * 352 / 375) 0 calc(100vw * 40 / 375);
     overflow: clip;
   }
 
@@ -156,8 +159,14 @@
     }
   }
 
-  .descriptionLeft { top: calc(100vw * 352 / 375); }
-  .descriptionRight { top: calc(100vw * 472 / 375); }
+  .descriptionLeft,
+  .descriptionRight {
+    position: relative;
+    top: auto;
+  }
+
+  // `.section p` resets margins, so this needs the extra class.
+  .section .descriptionRight { margin-top: calc(100vw * 20 / 375); }
 
   .rule {
     top: calc(100vw * 332 / 375);

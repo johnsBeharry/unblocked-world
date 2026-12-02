@@ -28,65 +28,59 @@
       "id": "submission-process",
       "title": "Submission Process",
       "items": [
-        "Visit the Ownership open call page.",
-        "Read the open call overview.",
-        "Review the Ownership theme.",
+        "Visit the Ownership open call page and read the brief.",
         "Choose a poster you've already made or create a new response.",
-        "Prepare your poster file or files and any supporting assets.",
-        "Open the submit page.",
-        "Complete the participant information.",
-        "Complete the poster information.",
-        "Upload the required files.",
-        "Accept the consent and copyright confirmations.",
-        "Submit your entry."
+        "Prepare your poster file and any optional supporting assets.",
+        "Open the submit page and join UNBLOCKED. You'll need to confirm your email address.",
+        "Add your poster details and upload your files. Your work saves as you go.",
+        "Read and accept the submission terms, then submit your poster."
       ]
     },
     {
       "id": "who-can-submit",
       "title": "Who Can Submit",
-      "items": [
-        "Designers",
-        "Artists",
-        "Illustrators",
-        "Typographers",
-        "Students",
-        "Studios",
-        "Independent creatives",
-        "Collaborative groups"
-      ]
+      "description": "If you make things, explore ideas or use creativity to question the world around you, this is for you. We welcome artists, designers, creative technologists, makers and independent creatives working across disciplines. Whether you work with images, words, sound, moving image, physical materials, code or something that doesn't fit neatly into a category, we'd like to see your perspective. The open call is open worldwide to anyone aged 18 or over. You don't need formal qualifications or professional experience.",
+      "items": []
     },
     {
       "id": "before-submitting",
       "title": "What You Need Before Submitting",
       "items": [
-        "Your full name.",
-        "Your email address.",
+        "Your full name and email address.",
         "Your country and city.",
         "Your website or Instagram, if available.",
-        "Your poster title.",
-        "Your poster concept.",
-        "Your final poster file or files."
+        "A title for your poster.",
+        "A short description of your concept, if you'd like to include one. If you use generative AI, include the tool name and prompts in this field.",
+        "Your final poster file and any supporting assets."
       ]
     },
     {
       "id": "poster-information",
-      "title": "Poster Information",
-      "description": "Your submission should explain the idea behind the work. Use the poster concept field to describe:",
+      "title": "Writing Your Concept",
+      "description": "The poster concept is optional. If you'd like to tell us more about your work, you could describe:",
       "items": [
         "The purpose of the poster.",
-        "The message being communicated.",
-        "The creative thinking process.",
-        "The design decisions.",
-        "How the work responds to Ownership."
+        "The message or question behind it.",
+        "The thinking and process that shaped it.",
+        "How the work responds to the theme of Ownership."
       ]
     },
     {
       "id": "rules",
-      "title": "Rules",
+      "title": "Rules & Your Work",
       "items": [
-        "Submitted work must be your own, or you must have permission and the right to submit it.",
-        "Work created before this open call is welcome.",
-        "Publication or exhibition versions may be requested later."
+        "It's free to enter. There is no submission fee.",
+        "The open call is open worldwide. Entrants must be 18 or older.",
+        "You can submit work made before the open call, or create something new.",
+        "It's still yours. You retain the copyright and moral authorship of your submitted work. Submitting doesn't mean handing your copyright to UNBLOCKED.",
+        "If your poster is selected, you give UNBLOCKED a non-exclusive, worldwide, royalty-free licence to reproduce, publish, display and distribute it in connection with UNBLOCKED and its activities.",
+        "This includes the UNBLOCKED Archive, our website and social channels, and communications about the open call. We're also developing a book and an exhibition. If these go ahead, selected posters may be included in the publication or displayed as part of the exhibition, including in print and digital formats and related documentation and promotion.",
+        "You can still use it. The licence doesn't stop you from sharing, publishing, exhibiting or licensing your work elsewhere.",
+        "We'll credit you. We'll credit creators by name wherever reasonably possible. We may make small technical adjustments for sizing, printing or display, but won't fundamentally change your work.",
+        "Make sure it's yours to submit. Your work must be your own, or you must have permission to submit it. Make sure you have the rights needed for any fonts, photographs, illustrations, textures or other third-party material you use, including for potential publication or exhibition.",
+        "By submitting, you confirm that you have the right to share the work with us and that doing so doesn't knowingly infringe someone else's rights.",
+        "AI can be part of your process, but it can't be the author. Generative AI may be used only as a minor assistive element. The primary visual concept, composition and typography must reflect substantial human authorship. Fully AI-generated images without significant human creative transformation are not eligible.",
+        "Be transparent. If you use generative AI, disclose it in your Poster Concept field, including the tool name and prompts used."
       ]
     }
   ],
@@ -131,17 +125,47 @@
   "afterSubmission": {
     "id": "after-submission",
     "title": "After Submission",
-    "description": "After submitting, you should receive a confirmation message or email. Please do not close or exit the page while your submission is uploading."
+    "description": "After submitting, you should receive a confirmation message or email. Please keep the page open while your files are uploading. Your submission will then be reviewed after the open call closes."
   },
   "faq": {
     "title": "FAQs",
-    "questions": [
-      "What is UNBLOCKED?",
-      "Who can submit to the open call?",
-      "Do I need professional experience to submit?",
-      "Can I submit multiple entries?",
-      "What themes can I respond to?",
-      "What file types can I submit?"
+    "items": [
+      {
+        "question": "What is UNBLOCKED?",
+        "answer": "UNBLOCKED is a creative programme making hidden systems visible. Through open calls, creative projects, grants and residencies, we support independent creative work that questions how things work and imagines how they could work better."
+      },
+      {
+        "question": "Who can submit to the open call?",
+        "answer": "Anyone aged 18 or over, anywhere in the world. We welcome artists, designers, creative technologists, makers and independent creatives working across disciplines. You don't need formal qualifications or professional experience."
+      },
+      {
+        "question": "Do I need professional experience to submit?",
+        "answer": "No. The open call is open to emerging and established creatives. You don't need formal qualifications or professional experience."
+      },
+      {
+        "question": "Can I submit multiple entries?",
+        "answer": "Yes. You can submit more than one poster. Please create a separate entry for each poster so that each submission can be reviewed individually."
+      },
+      {
+        "question": "What themes can I respond to?",
+        "answer": "This open call explores Ownership. There is no prescribed visual direction. You might consider what ownership means in relation to personal objects, shared spaces, digital work, access, control or value. These are starting points, not limits."
+      },
+      {
+        "question": "What file types and sizes can I submit?",
+        "answer": "Static posters can be submitted as JPG, PNG or PDF files up to 5 MB each. Motion posters can be submitted as GIF or MP4 files up to 20 MB each. You can also add up to three optional supporting files, using the same accepted formats and size limits."
+      },
+      {
+        "question": "Does it cost anything to enter?",
+        "answer": "No. Entry is completely free."
+      },
+      {
+        "question": "Do I keep the copyright to my poster?",
+        "answer": "Yes. You retain copyright and moral authorship. If your poster is selected, you give UNBLOCKED permission to use it in connection with the programme. This includes the Archive and, if they go ahead, the book and exhibition currently in development. The licence is non-exclusive, so you can continue to use and share your work."
+      },
+      {
+        "question": "Can I use AI in my poster?",
+        "answer": "Yes, but AI can only play a minor supporting role. The primary visual concept, composition and typography must reflect substantial human authorship. Fully AI-generated images without significant human creative transformation are not eligible. If you use generative AI, tell us in your Poster Concept field, including the tool name and prompts used."
+      }
     ],
     "prize": {
       "question": "What do I get if I win?",

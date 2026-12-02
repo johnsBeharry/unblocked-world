@@ -76,7 +76,7 @@ export function PosterDetailsPanel({ draft = {}, onDraftChange, error, errorAtte
             )
           })}
           <FormField label={content.concept} filled={Boolean(concept)} className={styles['poster-panel__concept']}>
-            <textarea className={`${field['form-field__control']} ${field['form-field__textarea']}`} aria-label={content.concept} placeholder={content.concept} maxLength={CONCEPT_MAX} value={concept} onChange={event => onDraftChange?.({ concept: event.target.value })} />
+            <textarea className={`${field['form-field__control']} ${field['form-field__textarea']}`} aria-label={content.concept} placeholder={content.conceptPlaceholder || content.concept} maxLength={CONCEPT_MAX} value={concept} onChange={event => onDraftChange?.({ concept: event.target.value })} />
             {/* Counter only once typing (the reference shows the empty field). */}
             {concept && <span className={styles['poster-panel__counter']} aria-live="polite">{concept.length} / {CONCEPT_MAX}</span>}
           </FormField>

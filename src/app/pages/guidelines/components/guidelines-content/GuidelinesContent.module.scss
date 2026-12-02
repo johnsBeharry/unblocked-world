@@ -58,7 +58,6 @@
   }
 
   .contentSections > :global(#before-submitting),
-  .contentSections > :global(#rules),
   .contentSections > :global(#after-submission) {
     display: none;
   }
@@ -163,6 +162,7 @@
     > :nth-child(2) { margin-top: vw(189.5); }
     > :nth-child(3) { margin-top: vw(200); }
     > :nth-child(4) { margin-top: vw(195); }
+    > :nth-child(5) { margin-top: vw(195); }
     > .guideSection:nth-child(6) { margin-top: vw(230); }
   }
 

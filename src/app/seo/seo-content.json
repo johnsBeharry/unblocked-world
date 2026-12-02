@@ -17,7 +17,11 @@
     "/": {},
     "/open-call": {
       "title": "Ownership Poster Contest — UNBLOCKED",
-      "description": "An open call for original poster work exploring ownership, value, money, labour, access and power. Interpret the theme through your own creative perspective."
+      "description": "An open call for original poster work exploring ownership, value, money, labour, access and power. Interpret the theme through your own creative perspective.",
+      "image": {
+        "src": "/og_open_call.png",
+        "alt": "Ownership, open call for posters, deadline 31 January 2027: a black striped cross on a pink poster"
+      }
     },
     "/guidelines": {
       "title": "Poster Submission Guidelines — UNBLOCKED",
@@ -37,7 +41,11 @@
     },
     "/submit": {
       "title": "Submit Your Poster — UNBLOCKED",
-      "description": "Submit original poster work responding to the UNBLOCKED Ownership theme. Review the contest process and submission guidelines before entering."
+      "description": "Submit original poster work responding to the UNBLOCKED Ownership theme. Review the contest process and submission guidelines before entering.",
+      "image": {
+        "src": "/og_open_call.png",
+        "alt": "Ownership, open call for posters, deadline 31 January 2027: a black striped cross on a pink poster"
+      }
     },
     "/submit/form/consent": {
       "title": "Submit Your Poster — UNBLOCKED",

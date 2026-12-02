@@ -19,7 +19,7 @@ The local development server runs at [http://localhost:5173](http://localhost:51
 ## Available routes
 
 - `/` — Home
-- `/posters` — Posters
+- `/open-call` — Open Call (the poster contest brief; `/posters` and `/poster` redirect here)
 - `/guidelines` — Guidelines
 - `/submit` — Submit
 

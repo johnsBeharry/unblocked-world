@@ -2,7 +2,7 @@
   "label": "Primary navigation",
   "home": { "label": "Home", "href": "/" },
   "links": [
-    { "label": "Poster", "href": "/posters" },
+    { "label": "Open Call", "href": "/open-call" },
     { "label": "Guidelines", "href": "/guidelines" },
     { "label": "Submit (→)", "href": "/submit" }
   ],

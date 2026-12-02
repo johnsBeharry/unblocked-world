@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Sharing: links to the Open Call page and the Submit page now show their own preview image (the Ownership poster call, deadline 31 January 2027) instead of the site's general UNBLOCKED image. Other pages are unchanged.
 - Open Call page on phones: the two paragraphs under "Sec. 01 (About the Theme)" no longer print over each other. The second paragraph now starts below the first and the section is taller to fit. Desktop and tablet are unchanged.
 - The poster contest brief page is now called "Open Call" and lives at /open-call (the nav link says "Open Call" and the footer "View Brief" link goes there). Old links to /posters and /poster redirect to it, including the Ownership theme anchor.
 - Analytics: every page now loads Umami (cloud.umami.is) to count visits. Local and staging visits are counted in the same Umami website as the live site.
